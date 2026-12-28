@@ -142,3 +142,6 @@ Every site that requires login (LinkedIn, Indeed, Naukri, Wellfound, Workday emp
 
 ## 14. Secure-card Google login in details gathering
 The preferences/data gathering workflow includes saving the user's Google login through a Secure Vault secure entry card, so Continue-with-Google sign-ins (Indeed, Wellfound, Naukri...) can proceed without repeated manual entry. Credentials go to secure storage only — never chat, never engine files, never the answers bank. Step is skippable; saved/not-saved state is shown.
+
+## 15. Account creation with recommended passwords
+If a portal needs an account, create it (user pre-authorised 2026-12-29). Use the browser/Google recommended strong password and store it in Google Password Manager (and Secure Vault where the flow offers it). Never invent a weak/shared password, never store passwords in engine files/chat/answers bank, never reuse the Google account password.
