@@ -136,3 +136,6 @@ applications — already-applied companies are excluded by criteria.
 
 ## 12. Intake UX: options, split questions, recommended default, remembered answers
 Preferences/data intake splits compound questions into single questions wherever possible, offers tap options instead of free text wherever answers are bounded (notice period, work mode, relocation, sponsorship, start date...), and pre-marks a RECOMMENDED option derived from the user's known profile with a short why. Every answer is remembered in the answers bank (with timestamp/source), reused automatically in autofill previews and future forms, editable/forgettable per answer, and never re-asked once answered.
+
+## 13. Login action button per site
+Every site that requires login (LinkedIn, Indeed, Naukri, Wellfound, Workday employers...) gets a Login action button in the control panel that opens the browser at that site's login page and hands over to the user to sign in himself; passwords are never asked for or stored. Login state is tracked per portal (not logged in / login opened / logged in verified / session expired, last-checked). No-login ATS forms (most Greenhouse/Lever/Ashby) show "no login needed".
