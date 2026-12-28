@@ -1,0 +1,300 @@
+# Singapore registry for Chintan auto-apply, compiled 2026-12-29 from web search.
+# careers_url copied verbatim from search results; blank = no official URL surfaced (never constructed). Some are single-job examples.
+# EP: Employment Pass employer-applied; qualifying salary S$5,600/mo rising with age (S$6,200 financial services), S$6,000/S$6,600 from 1 Jan 2027; COMPASS 40 pts; software developer on Shortage Occupation List.
+portals:
+- company: Grab
+  segment: singapore
+  careers_url: https://www.grab.careers/en/jobs/744000157760999/senior-software-engineer-backend/
+  ats_platform: smartrecruiters
+  singapore_hiring: SG HQ; Senior Backend Singapore onsite, 5+ yrs distributed, Go
+  backend_relevance: high
+  ep_sponsorship: ''
+  notes: Superapp/payments; Java/Python/Go principal roles
+- company: Shopee (Sea)
+  segment: singapore
+  careers_url: https://careers.shopee.sg/job-detail/J02048392/1
+  ats_platform: custom
+  singapore_hiring: Singapore backend roles; distributed marketplace, Java/Python/Go
+  backend_relevance: high
+  ep_sponsorship: Graduate postings prioritise current SG right-to-work, no Shopee visa sponsorship
+  notes: One Sea Group process at a time
+- company: Airwallex
+  segment: singapore
+  careers_url: https://careers.airwallex.com/job/25da333f-d040-4ef0-a765-c9dc74283bc5/engineering-lead-billing/
+  ats_platform: ashby
+  singapore_hiring: Co-HQ Singapore; Senior SWE Risk Platform 4y, SWE II 2y on MCF; Java/Kotlin
+  backend_relevance: high
+  ep_sponsorship: ''
+  notes: Fintech; SG office 5 days; relocation evidenced for KYC lead
+- company: Stripe SG
+  segment: singapore
+  careers_url: https://www.mycareersfuture.gov.sg/job/engineering/software-engineer-stripe-payments-singapore-abf7dae0821124f3600394d14d03a44c?source=MCF&event=SuggestedJob
+  ats_platform: greenhouse
+  singapore_hiring: SG Cards team; SWE 2-8y APIs/services
+  backend_relevance: high
+  ep_sponsorship: ''
+  notes: Official careers URL not in search results; MCF listing used
+- company: Wise SG
+  segment: singapore
+  careers_url: https://wise.jobs/job/product-engineer-cards-api-wise-platform-in-singapore-jid-746?utm_source=Everywhere+Ventures+job+board&utm_medium=getro.com&gh_src=Everywhere+Ventures+job+board
+  ats_platform: greenhouse
+  singapore_hiring: SG Senior SWE APAC Expansion Java/Spring Boot; Cards API Java
+  backend_relevance: high
+  ep_sponsorship: ''
+  notes: gh_src evidences Greenhouse
+- company: Databricks SG
+  segment: singapore
+  careers_url: https://www.databricks.com/company/careers/open-positions?department=all&location=all&search=SA
+  ats_platform: greenhouse
+  singapore_hiring: SG Sr Solutions Engineer; backend SG not evidenced
+  backend_relevance: med
+  ep_sponsorship: 'Aggregator: no visa sponsorship for that role'
+  notes: Distributed/Java/Scala/Python fit
+- company: TikTok/ByteDance SG
+  segment: singapore
+  careers_url: https://lifeattiktok.com/search/7664462943804016949
+  ats_platform: custom
+  singapore_hiring: SG backend roles Dec 2026; global HQ SG
+  backend_relevance: high
+  ep_sponsorship: ''
+  notes: Java/Go/Python, Kafka, recommendation
+- company: Carousell
+  segment: singapore
+  careers_url: https://careers.smartrecruiters.com/CarousellGroup/?utm_source=ig&utm_medium=social&utm_content=link_in_bio
+  ats_platform: smartrecruiters
+  singapore_hiring: SG main hub, 24 roles aggregator
+  backend_relevance: high
+  ep_sponsorship: ''
+  notes: Go/Python/Java marketplace
+- company: PropertyGuru
+  segment: singapore
+  careers_url: https://propertyguru.wd105.myworkdayjobs.com/en-US/PropertyGuru/?start=20
+  ats_platform: workday
+  singapore_hiring: SG roles, ~4 open
+  backend_relevance: low
+  ep_sponsorship: ''
+  notes: Node/.NET led
+- company: Traveloka SG
+  segment: singapore
+  careers_url: https://careers.traveloka.com/jobs?location=SG
+  ats_platform: custom
+  singapore_hiring: Official SG-filtered page Nov-Dec 2026
+  backend_relevance: high
+  ep_sponsorship: ''
+  notes: Java/Go/Python travel
+- company: Funding Societies
+  segment: singapore
+  careers_url: https://apply.workable.com/fundingsocieties/
+  ats_platform: workable
+  singapore_hiring: SG roles on Workable, 13 SG aggregator
+  backend_relevance: med
+  ep_sponsorship: ''
+  notes: Go/Node/Python lending
+- company: Aspire
+  segment: singapore
+  careers_url: ''
+  ats_platform: unknown
+  singapore_hiring: SG HQ/key market, SG roles Dec 2026; no official careers URL in results
+  backend_relevance: high
+  ep_sponsorship: ''
+  notes: Fintech ledger; Go/PHP/Python/Java
+- company: Nium
+  segment: singapore
+  careers_url: https://jobs.lever.co/nium?location=Singapore
+  ats_platform: lever
+  singapore_hiring: Co-HQ SG; Lever SG roles
+  backend_relevance: high
+  ep_sponsorship: ''
+  notes: Java/Spring/Kafka payments; SG eng unclear
+- company: Thunes
+  segment: singapore
+  careers_url: https://job-boards.greenhouse.io/embed/job_board?for=thunes
+  ats_platform: greenhouse
+  singapore_hiring: SG HQ, 39 jobs, SG AI roles
+  backend_relevance: med
+  ep_sponsorship: No posting mentions sponsorship
+  notes: Go/Perl/Python payments
+- company: Sleek
+  segment: singapore
+  careers_url: ''
+  ats_platform: workable
+  singapore_hiring: SG office roles; eng remote/India
+  backend_relevance: med
+  ep_sponsorship: 'One SG posting: existing SG work rights, no sponsorship'
+  notes: TS/Node SaaS
+- company: Xendit SG
+  segment: singapore
+  careers_url: https://job-boards.greenhouse.io/xendit
+  ats_platform: greenhouse
+  singapore_hiring: 17 roles, SG non-backend roles
+  backend_relevance: med
+  ep_sponsorship: ''
+  notes: Payments; SG backend not evidenced
+- company: Glints
+  segment: singapore
+  careers_url: ''
+  ats_platform: lever
+  singapore_hiring: SG HQ talent platform; backend role closed
+  backend_relevance: low
+  ep_sponsorship: ''
+  notes: Node/TS
+- company: ShopBack
+  segment: singapore
+  careers_url: ''
+  ats_platform: lever
+  singapore_hiring: 15-16 SG roles incl software eng
+  backend_relevance: high
+  ep_sponsorship: Sponsorship not stated
+  notes: Node/TS, Kafka/Postgres/K8s
+- company: Ninja Van
+  segment: singapore
+  careers_url: https://jobs.lever.co/ninjavan/?+corporate+service%5B0%5D&+corporate+service%5B1%5D&+corporate+service%5B2%5D&+strategy=%2F1000&workplaceType=onsite
+  ats_platform: lever
+  singapore_hiring: SG-founded; limited SG hiring now
+  backend_relevance: high
+  ep_sponsorship: ''
+  notes: Java/Go/Python logistics
+- company: Circles.Life
+  segment: singapore
+  careers_url: ''
+  ats_platform: workday
+  singapore_hiring: SG-based, 11 SG roles; backend elsewhere
+  backend_relevance: med
+  ep_sponsorship: ''
+  notes: Java/Spring/Go telco SaaS
+- company: Partior
+  segment: singapore
+  careers_url: ''
+  ats_platform: unknown
+  singapore_hiring: SG HQ, no current openings
+  backend_relevance: high
+  ep_sponsorship: Weak third-party sponsor tracker only
+  notes: Java microservices clearing; no live role
+- company: Endowus
+  segment: singapore
+  careers_url: https://endowus.careers-page.com/
+  ats_platform: careers-page
+  singapore_hiring: SG HQ, 11 openings incl SG
+  backend_relevance: high
+  ep_sponsorship: ''
+  notes: Scala/Java/Kotlin/Kafka wealth
+- company: StashAway
+  segment: singapore
+  careers_url: https://careers.kula.ai/stashaway
+  ats_platform: kula
+  singapore_hiring: SG roles on board
+  backend_relevance: high
+  ep_sponsorship: ''
+  notes: Scala/Kotlin/Python/Kafka
+- company: Syfe
+  segment: singapore
+  careers_url: https://www.careers-page.com/syfe
+  ats_platform: careers-page
+  singapore_hiring: 39 openings; backend mainly Gurugram
+  backend_relevance: med
+  ep_sponsorship: ''
+  notes: Java/Kotlin; SG backend not evidenced
+- company: Validus
+  segment: singapore
+  careers_url: ''
+  ats_platform: unknown
+  singapore_hiring: SG HQ; MCF no current openings
+  backend_relevance: low
+  ep_sponsorship: 'Older listing: sponsorship reviewed after authorised candidates'
+  notes: SME financing
+- company: Akulaku
+  segment: singapore
+  careers_url: ''
+  ats_platform: unknown
+  singapore_hiring: No SG role evidenced; Jakarta listings
+  backend_relevance: low
+  ep_sponsorship: ''
+  notes: Java/Spring/Kafka in Jakarta
+- company: Kredivo Group
+  segment: singapore
+  careers_url: https://kredivo-group.breezy.hr/
+  ats_platform: breezy
+  singapore_hiring: SG HQ; SG Software Engineer-AI 3+ Python
+  backend_relevance: high
+  ep_sponsorship: ''
+  notes: Python backend, AWS/GCP
+- company: Advance Intelligence Group
+  segment: singapore
+  careers_url: ''
+  ats_platform: unknown
+  singapore_hiring: SG HQ; SG roles; Atome Java/Spring
+  backend_relevance: high
+  ep_sponsorship: Some listings local candidates only
+  notes: BNPL/fintech
+- company: Ajaib Group
+  segment: singapore
+  careers_url: https://apply.workable.com/ajaib/
+  ats_platform: workable
+  singapore_hiring: No SG role; Jakarta HQ, remote SEA
+  backend_relevance: low
+  ep_sponsorship: ''
+  notes: Java/Go trading
+- company: Sea Group (Garena/Monee)
+  segment: singapore
+  careers_url: https://career.sea.com/position/J02218134
+  ats_platform: custom
+  singapore_hiring: SG backend 3+ Enterprise IM; Garena backend 2+
+  backend_relevance: high
+  ep_sponsorship: 'Shopee grad: prioritise SG right-to-work'
+  notes: Go/Python payments/messaging
+- company: Lazada SG
+  segment: singapore
+  careers_url: https://www.lazada.com/en/careers/department/technology-ai-product/
+  ats_platform: custom
+  singapore_hiring: SG roles ~6, mostly ops/finance
+  backend_relevance: med
+  ep_sponsorship: ''
+  notes: E-commerce; SG backend not evidenced
+- company: Ant International SG
+  segment: singapore
+  careers_url: https://www.linkedin.com/jobs/view/senior-java-software-engineer-at-ant-international-4494980729
+  ats_platform: unknown
+  singapore_hiring: SG Antom Senior Java min 2y Spring/SQL
+  backend_relevance: high
+  ep_sponsorship: ''
+  notes: Payments/digital bank Java
+- company: GXS Bank
+  segment: singapore
+  careers_url: http://gxs.wd3.myworkdayjobs.com/GXS/job/Singapore-Singapore/Operations-Analyst--Contract-_R-2026-11-102027
+  ats_platform: workday
+  singapore_hiring: 10 SG roles, no backend in count
+  backend_relevance: med
+  ep_sponsorship: ''
+  notes: Go/Kafka digital bank
+- company: Trust Bank SG
+  segment: singapore
+  careers_url: https://job-boards.greenhouse.io/trustbank
+  ats_platform: greenhouse
+  singapore_hiring: 17 SG jobs; no experienced backend
+  backend_relevance: med
+  ep_sponsorship: ''
+  notes: Java/Spring/Python bank
+- company: YouTrip
+  segment: singapore
+  careers_url: https://apply.workable.com/youtrip
+  ats_platform: workable
+  singapore_hiring: ~60 jobs, many SG hybrid eng
+  backend_relevance: high
+  ep_sponsorship: ''
+  notes: Java/Python/Go payments
+- company: Coda Payments
+  segment: singapore
+  careers_url: https://jobs.lever.co/Coda/e5c25039-1431-4d35-834d-1610f8b071fb
+  ats_platform: lever
+  singapore_hiring: SG HQ 600+; SG backend location unverified
+  backend_relevance: high
+  ep_sponsorship: ''
+  notes: Java/Kotlin/Python Quarkus payments
+- company: Rapyd SG
+  segment: singapore
+  careers_url: ''
+  ats_platform: comeet
+  singapore_hiring: SG compliance/legal; no SG eng
+  backend_relevance: low
+  ep_sponsorship: ''
+  notes: Node/TS globally
