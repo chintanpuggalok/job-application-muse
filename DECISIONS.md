@@ -139,3 +139,6 @@ Preferences/data intake splits compound questions into single questions wherever
 
 ## 13. Login action button per site
 Every site that requires login (LinkedIn, Indeed, Naukri, Wellfound, Workday employers...) gets a Login action button in the control panel that opens the browser at that site's login page and hands over to the user to sign in himself; passwords are never asked for or stored. Login state is tracked per portal (not logged in / login opened / logged in verified / session expired, last-checked). No-login ATS forms (most Greenhouse/Lever/Ashby) show "no login needed".
+
+## 14. Secure-card Google login in details gathering
+The preferences/data gathering workflow includes saving the user's Google login through a Secure Vault secure entry card, so Continue-with-Google sign-ins (Indeed, Wellfound, Naukri...) can proceed without repeated manual entry. Credentials go to secure storage only — never chat, never engine files, never the answers bank. Step is skippable; saved/not-saved state is shown.
