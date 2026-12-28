@@ -145,3 +145,6 @@ The preferences/data gathering workflow includes saving the user's Google login 
 
 ## 15. Account creation with recommended passwords
 If a portal needs an account, create it (user pre-authorised 2026-12-29). Use the browser/Google recommended strong password and store it in Google Password Manager (and Secure Vault where the flow offers it). Never invent a weak/shared password, never store passwords in engine files/chat/answers bank, never reuse the Google account password.
+
+## 16. Auto-apply recommended jobs (fit >= 75)
+User authorised 2026-12-29: keep applying to recommended jobs with fit score >= 75 without per-job approval; inform after each submission with confirmation evidence. Below 75 still needs approval. Daily caps, excluded companies, unknown-question pause, OTP/login ping, and Singapore/EU/US/India criteria still apply. Dry-run off for this lane.
