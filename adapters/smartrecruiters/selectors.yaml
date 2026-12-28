@@ -1,0 +1,47 @@
+# SmartRecruiters (jobs.smartrecruiters.com / careers.smartrecruiters.com)
+# VERIFIED 2026-12-29 by supervised dry-run browser mapping (no data entered,
+# nothing submitted):
+#   Freshworks board -> "Lead Software Engineer - Full Stack", Hyderabad
+#   https://jobs.smartrecruiters.com/Freshworks/744000137424679-lead-software-engineer-full-stack
+#   Apply button label: "I'm interested" (x2 on posting, no "Apply" button)
+#   Form: https://jobs.smartrecruiters.com/oneclick-ui/company/Freshworks/publication/<uuid>?dcr_ci=Freshworks
+#   Title: "Easy apply - <role> - <company>"; no login wall / OTP / CAPTCHA seen.
+# Form is multi-step: this profile page ends in "Next" (no Submit here), so
+# screening/consent/submit live on a later step (not yet observed - reaching
+# it needs the required phone + experience dates; see README.md).
+#
+# Page structure observed, in order:
+#   1. "Easy Apply" - resume-parse upload ("Choose a file or drop it here",
+#      10MB) OR "Apply With Indeed" import (no LinkedIn import button)
+#   2. "Personal information" - First name*, Last name*, Email*,
+#      Confirm your email*, City* (autocomplete combobox),
+#      Phone number* (Country code combobox pre-set "India +91" + number)
+#   3. "Experience *" - "+ Add" expander: Title* (combobox), Company,
+#      Office location, Description, From* / To* (date pickers),
+#      "I currently work here" checkbox, Cancel/Save
+#   4. "Education *" - "+ Add" expander: Institution* (combobox), Major,
+#      Degree, School location, Description, From / To (optional dates),
+#      "I currently attend" checkbox, Cancel/Save
+#   5. "Your Profiles" - LinkedIn / Facebook / X (fka Twitter) / Website
+#      (all optional)
+#   6. "Resume *" - SECOND "Choose a file or drop it here" upload (10MB);
+#      scope by section/order, labels are duplicated
+#   7. "Message to the Hiring Team" - optional textarea
+#      ("Let the company know about your interest working there")
+#   8. "Next" primary button, "Privacy Notice" link, "Cookie Settings"
+# No screening questions and no consent checkboxes on this page.
+# Duplicated labels needing order/section scoping: file upload x2, "+ Add" x2,
+# Description/From/To/Cancel/Save x2 (Experience before Education).
+#
+# The adapter primarily locates by accessible label/role (labels above);
+# the CSS below is only a fallback if label lookup fails.
+apply_button_text: "I'm interested"
+next_button_text: "Next"
+submit_button: "button[type=submit]"
+first_name: "input[name*=first i], input[id*=first i]"
+last_name: "input[name*=last i], input[id*=last i]"
+email: "input[type=email], input[name*=email i]"
+phone: "input[type=tel], input[name*=phone i]"
+linkedin: "input[name*=linkedin i], input[id*=linkedin i]"
+resume_upload: "input[type=file]"
+confirmation: "body"

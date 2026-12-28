@@ -1,0 +1,41 @@
+# iCIMS ATS (careers-<company>.icims.com / globalcareers-<company>.icims.com,
+# often iframed into the employer's own careers page with ?in_iframe=1).
+#
+# Per-employer tenants: NO shared iCIMS login. Each employer portal needs its
+# own candidate profile (login name + password created during first apply, or
+# social sign-in). The adapter NEVER creates an account or sets a password:
+# it pauses with NeedsUser(kind=login) so the user logs in / creates the
+# profile himself, then the run resumes on the authenticated session.
+#
+# Status: job-page + Apply entry mapped live 2026-12-29 (Atlassian tenant,
+# Senior Backend Software Engineer, Bengaluru — see FLOW.md). Post-login
+# profile/screening selectors are UNVERIFIED until a logged-in dry-run;
+# they use iCIMS's stable id/name conventions (person.* / candidate fields)
+# plus label-text fallbacks in adapter.py. Tweak here on failure, not in code.
+
+# --- job page / search ---
+apply_button: "a:has-text('Apply for This Job Online'), button:has-text('Apply for This Job Online'), a:has-text('Apply for this job'), a:has-text('Apply Now'), a.icims-apply-button, #applyButton"
+login_link: "a:has-text('Log Back In'), a:has-text('Log back in')"
+job_link: "a[href*='/jobs/'][href*='/job']"
+search_keyword_input: "input[name*='searchKeyword'], input[id*='searchKeyword'], input[placeholder*='keyword' i]"
+
+# --- email-check / account gate (pause here, never create account) ---
+email_check_input: "input[type=email], input[name*='email' i], input[id*='email' i]"
+password_input: "input[type=password]"
+
+# --- candidate profile (post-login) ---
+first_name: "input[name*='firstName' i], input[id*='firstName' i], input[name*='firstname' i]"
+last_name: "input[name*='lastName' i], input[id*='lastName' i], input[name*='lastname' i]"
+email: "input[type=email], input[name*='email' i], input[id*='email' i]"
+phone: "input[type=tel], input[name*='phone' i], input[id*='phone' i]"
+city: "input[name*='city' i], input[id*='city' i]"
+linkedin: "input[name*='linkedin' i], input[id*='linkedin' i]"
+resume_upload: "input[type=file]"
+
+# --- wizard navigation (intermediate steps only; final submit is separate) ---
+next_button: "button:has-text('Next'), input[type=submit][value='Next'], button:has-text('Continue'), button:has-text('Update Profile'), button:has-text('Submit Profile'), a:has-text('Next')"
+# Final submission ONLY. Base PortalAdapter.submit() clicks this after the
+# approval + dry-run + complete-profile gate in engine/core.py. Dry-run
+# stops before it; fill_form() must never click it.
+submit_button: "button:has-text('Submit Application'), input[type=submit][value*='Submit Application' i], button:has-text('Submit')"
+confirmation: "body"

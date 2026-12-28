@@ -1,0 +1,81 @@
+# Workday candidate apply flow (*.wd<N>.myworkdayjobs.com / wd<N>.myworkdaysite.com)
+#
+# VERIFIED 2026-12-29 by supervised dry-run browser mapping on the Target tenant
+# (target.wd5.myworkdayjobs.com, "Sr Engineer - Ad Tech", Bangalore, R0000443600):
+#   search page ("Search for jobs or keywords" + Search, "32 Jobs Found")
+#   -> job detail with a single "Apply" button
+#   -> modal "Start Your Application" with, in order:
+#        "Autofill with Resume" / "Apply Manually" / "Use My Last Application"
+#   -> "Apply Manually" navigates to .../apply/applyManually
+#   -> progress "Application Progress", 6 steps: Create Account/Sign In,
+#        My Information, My Experience, Application Questions,
+#        Voluntary Disclosures, Review
+#   -> Create Account wall: Email Address*, Password*, Verify New Password*,
+#        password rules (special/upper/lower/numeric/alpha, min 8 chars),
+#        career-privacy-notice checkbox, "Create Account" button,
+#        "Already have an account? Sign In", "Forgot your password?",
+#        hidden honeypot ("Enter website... robots only") - never touch it.
+#   No guest-apply path. Mapping stopped at the account wall: no account was
+#   created, nothing was entered, nothing submitted.
+# A closed posting shows "The job you are looking for is no longer open."
+# and has no Apply button.
+#
+# Everything below the account wall (My Information .. Review) is coded from
+# Workday's standard data-automation-id convention (stable across tenants,
+# unlike generated element ids) and is UNVERIFIED live until the user creates /
+# signs into a tenant account and a dry-run walks the wizard. The adapter
+# pauses with NeedsUser on any required field/question it has no approved
+# answer for, so an unverified selector fails safe, never guesses.
+#
+# Workday "selects" are <button>s opening a custom listbox, not <select>s.
+
+# --- job search / detail (labels verified; automation-ids standard) ---
+search_input: '[data-automation-id="keywordSearchInput"], input[aria-label*="Search for jobs" i], input[placeholder*="Search for jobs" i]'
+search_button: '[data-automation-id="keywordSearchButton"], button:has-text("Search")'
+job_title_link: 'a[data-automation-id="jobTitle"]'
+job_location: '[data-automation-id="locations"]'
+apply_button: '[data-automation-id="applyButton"], a:has-text("Apply"), button:has-text("Apply")'
+closed_text: "no longer open"
+
+# --- Start Your Application modal (option labels verified) ---
+apply_manually: '[data-automation-id="applyManually"], a:has-text("Apply Manually"), button:has-text("Apply Manually")'
+autofill_with_resume: '[data-automation-id="autofillWithResume"], a:has-text("Autofill with Resume"), button:has-text("Autofill with Resume")'
+use_last_application: '[data-automation-id="useMyLastApplication"], a:has-text("Use My Last Application"), button:has-text("Use My Last Application")'
+
+# --- Create Account / Sign In wall (fields verified; never auto-filled) ---
+create_account_submit: '[data-automation-id="createAccountSubmitButton"]'
+sign_in_submit: '[data-automation-id="signInSubmitButton"]'
+account_email: 'input[data-automation-id="email"]'
+account_password: 'input[data-automation-id="password"]'
+account_verify_password: 'input[data-automation-id="verifyPassword"]'
+honeypot: '[data-automation-id="beecatcher"]'
+
+# --- wizard pages (UNVERIFIED live; standard automation-ids) ---
+page_my_information: '[data-automation-id="contactInformationPage"]'
+page_my_experience: '[data-automation-id="myExperiencePage"]'
+page_voluntary_disclosures: '[data-automation-id="voluntaryDisclosuresPage"]'
+page_self_identification: '[data-automation-id="selfIdentificationPage"]'
+progress: '[aria-label="Application Progress"], [data-automation-id="progressBar"]'
+
+# --- My Information fields (UNVERIFIED live) ---
+first_name: 'input[data-automation-id="legalNameSection_firstName"]'
+last_name: 'input[data-automation-id="legalNameSection_lastName"]'
+email: 'input[data-automation-id="email"]'
+phone: 'input[data-automation-id="phone-number"]'
+phone_device_type: 'button[data-automation-id="phone-device-type"]'
+address_line1: 'input[data-automation-id="addressSection_addressLine1"]'
+city: 'input[data-automation-id="addressSection_city"]'
+postal_code: 'input[data-automation-id="addressSection_postalCode"]'
+country_region: 'button[data-automation-id="addressSection_countryRegion"]'
+
+# --- My Experience / resume (UNVERIFIED live) ---
+resume_section: '[data-automation-id="resumeSection"]'
+resume_upload: 'input[type="file"][data-automation-id*="resume" i], [data-automation-id="resumeSection"] input[type="file"], input[type="file"]'
+
+# --- navigation / review / confirmation (UNVERIFIED live) ---
+next_button: '[data-automation-id="bottom-navigation-next-button"], [data-automation-id="pageFooterNextButton"], button:has-text("Save and Continue"), button:has-text("Next")'
+back_button: '[data-automation-id="bottom-navigation-previous-button"], [data-automation-id="pageFooterPreviousButton"], button:has-text("Back")'
+submit_button: '[data-automation-id="pageFooterSubmitButton"], [data-automation-id="bottom-navigation-submit-button"], button:has-text("Submit")'
+error_banner: '[data-automation-id="errorBanner"]'
+confirmation: '[data-automation-id="thankYouMessage"]'
+dropdown_option: '[role="option"], [data-automation-id="promptOption"], [data-automation-id="menuItem"]'
