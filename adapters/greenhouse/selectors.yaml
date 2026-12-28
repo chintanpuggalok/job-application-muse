@@ -1,0 +1,10 @@
+# Greenhouse ATS application form (boards.greenhouse.io / job-boards.greenhouse.io)
+# Status: UNVERIFIED - map/confirm on first Muse browser run, then tweak here.
+first_name: "#first_name"
+last_name: "#last_name"
+email: "#email"
+phone: "#phone"
+resume_upload: "input[type=file][id*=resume], input[type=file]"
+linkedin: "input[id*=linkedin], input[name*=linkedin]"
+submit_button: "#submit_app, button[type=submit]"
+confirmation: "body"

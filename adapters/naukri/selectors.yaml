@@ -1,0 +1,8 @@
+# Naukri apply flow - UNVERIFIED, map on first run.
+apply_button: "button:has-text('Apply'), .apply-button"
+name: "input[name*=name]"
+email: "input[type=email]"
+phone: "input[type=tel]"
+resume_upload: "input[type=file]"
+submit_button: "button[type=submit]"
+confirmation: "body"

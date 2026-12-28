@@ -1,0 +1,8 @@
+# Ashby ATS (jobs.ashbyhq.com/<company>/<id>) - UNVERIFIED, map on first run.
+name: "input[name*=name], input[placeholder*=Name]"
+email: "input[type=email]"
+phone: "input[type=tel]"
+resume_upload: "input[type=file]"
+linkedin: "input[name*=linkedin], input[placeholder*=LinkedIn]"
+submit_button: "button[type=submit]"
+confirmation: "body"

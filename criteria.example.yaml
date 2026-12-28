@@ -1,0 +1,22 @@
+# Hard filters. A job failing any filter never enters the approval queue.
+hard_filters:
+  title_must_match_any: ["backend", "software engineer", "platform engineer", "inference"]
+  title_must_not_match: ["frontend", "full stack", "full-stack", "data engineer",
+                         "ml engineer i", "wordpress", "php", "react", "devops",
+                         "site reliability", "architect", "intern", "manager"]
+  min_years_required_max: 6        # skip roles demanding more years than this
+  seniority: ["senior", "sde 2", "sde ii", "mid-senior", "staff"]  # staff = stretch, flag
+  remote_or_relocatable: true
+  sponsorship: "required_outside_india"   # EU/US roles must sponsor or say so
+  salary_floor_usd: 0              # set your floor; below it, skip unless flagged
+exclude_companies: []            # companies you already applied to / are in process with
+limits:
+  max_applications_per_day_per_portal: 5
+  max_applications_per_day_total: 10
+  min_delay_seconds_between_actions: 2     # human-paced
+  max_delay_seconds_between_actions: 6
+  min_delay_seconds_between_applications: 120
+safety:
+  dry_run_default: true
+  require_approved_status: true    # queue.json job.status must be "approved"
+  never_store_passwords_or_otps: true

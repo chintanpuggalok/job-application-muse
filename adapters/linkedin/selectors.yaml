@@ -1,0 +1,10 @@
+# LinkedIn Easy Apply - UNVERIFIED. WARNING: automating LinkedIn risks
+# account restriction (ToS). Prefer manual/browser-assisted apply; see README.
+easy_apply_button: "button.jobs-apply-button"
+modal: ".jobs-easy-apply-modal"
+phone: "input[id*=phoneNumber]"
+resume_upload: "input[type=file]"
+next_button: "button[aria-label='Continue to next step']"
+review_button: "button[aria-label='Review your application']"
+submit_button: "button[aria-label='Submit application']"
+confirmation: ".artdeco-modal__content"

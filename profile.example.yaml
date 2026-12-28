@@ -1,0 +1,36 @@
+# Answers bank for job applications. Copy to profile.yaml and fill in.
+# Fields listed under needs_user MUST be filled before any real run;
+# the engine refuses to submit while they are unset.
+# Never put passwords or OTPs in this file.
+name: "Your Name"
+email: "you@example.com"        # applications inbox
+phone: null                     # needs_user
+location: "Your City, Country"
+current_role: "<your current title>"
+current_company: "<your current company>"
+previous_companies: []
+years_experience: 0
+education: "<degree, school, year>"
+skills: []
+resume_path: "~/path/to/your-resume.pdf"
+
+target:
+  roles: ["Senior Backend Engineer"]
+  regions: ["Remote"]
+  salary_usd: "<min>-<max>"
+  relocation: false
+  sponsorship_required: false
+
+work_authorization:
+  home_country: "<e.g. Citizen, authorized>"
+  elsewhere: "<e.g. Requires visa sponsorship>"
+
+answers:
+  notice_period: null
+  linkedin_url: null
+  github_url: null
+  portfolio_url: null
+  earliest_start: null
+  why_this_company: null        # per-job, drafted by your agent, approved by you
+
+needs_user: [phone, notice_period, linkedin_url, github_url, earliest_start]

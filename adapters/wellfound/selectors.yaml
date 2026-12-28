@@ -1,0 +1,6 @@
+# Wellfound (wellfound.com) apply flow - UNVERIFIED, map on first run.
+apply_button: "button:has-text('Apply')"
+message: "textarea"
+resume_upload: "input[type=file]"
+submit_button: "button:has-text('Send application'), button[type=submit]"
+confirmation: "body"

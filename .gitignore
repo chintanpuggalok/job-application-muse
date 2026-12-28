@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+runs/
+*.png
+profile.yaml
+criteria.yaml
+queue.json
+needs_user.json
+resume*.pdf

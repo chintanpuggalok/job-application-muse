@@ -1,0 +1,707 @@
+# Job portal registry for the auto-apply engine
+# Compiled 2026-12-29 from web search; careers_url copied verbatim from search results (never constructed).
+# Some URLs are single-job/filtered-search examples evidencing the portal/ATS - they may expire; normalise to portal root on first browser run.
+# ats_platform only named where URL domain/snippet evidences it; own-domain portals = custom (underlying ATS unknown until first run).
+# Segments: fortune500 (incl flagged non-US-HQ Accenture/SAP/Airbnb - see notes), startup1000+ (incl public scaleups/subsidiaries/consultancies flagged in notes).
+# Do not auto-submit without approval queue + dry-run; see portals.md automation notes.
+portals:
+- company: Microsoft
+  segment: fortune500
+  careers_url: https://careers.microsoft.com/v2/global/en/locations/india.html
+  ats_platform: custom
+  india_hiring: India page lists Bengaluru, Gurugram, Hyderabad, Mumbai, Noida; Bengaluru/Hyderabad software engineering roles in snippets
+  backend_relevance: high
+  notes: Azure/CoreAI backend and distributed systems; Java/Python/C# roles in India Development Center
+- company: Alphabet (Google)
+  segment: fortune500
+  careers_url: https://www.google.com/about/careers/applications/jobs/results?location=Bangalore,+India
+  ats_platform: custom
+  india_hiring: Bengaluru search results list many Senior/Staff Software Engineer roles, Google Cloud and infrastructure
+  backend_relevance: high
+  notes: Strong distributed systems/backend fit; Java/Python/Go
+- company: Adobe
+  segment: fortune500
+  careers_url: https://careers.adobe.com/us/en/search-results?keywords=Bengaluru
+  ats_platform: custom
+  india_hiring: 35 Bengaluru results in snippet; offices Bengaluru (Bellandur) and Noida; SDE-3 roles noted
+  backend_relevance: high
+  notes: Experience Cloud / AI platform backend; Java/Python
+- company: Salesforce
+  segment: fortune500
+  careers_url: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Developer--SMTS_JR373781
+  ats_platform: workday
+  india_hiring: Hyderabad primary, Bangalore additional location; MTS/SMTS/LMTS software engineer hiring in Hyderabad/Bangalore
+  backend_relevance: high
+  notes: Single-job URL evidencing Workday portal; core platform backend roles cite Java/Python/Go, distributed systems
+- company: Apple
+  segment: fortune500
+  careers_url: https://jobs.apple.com/en-in/search?location=india-INDC&page=2
+  ats_platform: custom
+  india_hiring: India search ~200 results; Bengaluru/Hyderabad roles incl. Java Spring Boot microservices, IS&T and Services Engineering
+  backend_relevance: high
+  notes: IS&T/AiDP Java-Spring backend is direct fit; much other India hiring is ML/hardware
+- company: Oracle
+  segment: fortune500
+  careers_url: https://careers.oracle.com/en/sites/jobsearch/job/347752/
+  ats_platform: custom
+  india_hiring: Bengaluru-heavy India hiring; snippet counts 429 India roles, 331 Bengaluru, 102 software engineering
+  backend_relevance: high
+  notes: OCI/cloud and Java application engineering; single-job URL evidencing portal
+- company: IBM
+  segment: fortune500
+  careers_url: https://www.ibm.com/careers/search?country=India
+  ats_platform: custom
+  india_hiring: India-filtered search; Bengaluru/Hyderabad software engineering, IBM Software Labs India
+  backend_relevance: med
+  notes: Mix of product (incl. Confluent/Flink-adjacent) and consulting roles; filter carefully
+- company: Cisco
+  segment: fortune500
+  careers_url: https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Bangalore-India/Software-Engineer--004-_2034667-1
+  ats_platform: workday
+  india_hiring: Bengaluru office, backend-focused Webex Developer Platform role; Python/cloud/Kafka roles in similar-jobs snippet
+  backend_relevance: med
+  notes: Webex/cloud backend fits; much India hiring is networking/silicon
+- company: Intel
+  segment: fortune500
+  careers_url: https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Senior-Low-Level-Software-Engineer_JR0288297
+  ats_platform: workday
+  india_hiring: Primary location India, Bangalore; multiple Bengaluru software roles
+  backend_relevance: low
+  notes: Mostly systems/firmware/C++; occasional enterprise/cloud app roles
+- company: Nvidia
+  segment: fortune500
+  careers_url: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-GPU-System-Software-Engineer_JR2031309
+  ats_platform: workday
+  india_hiring: Employer IN01 NVIDIA Graphics Bengaluru; 228 India roles per aggregator snippet, Bengaluru-heavy
+  backend_relevance: med
+  notes: Systems/AI infrastructure; Python relevant, Java backend less so
+- company: Dell Technologies
+  segment: fortune500
+  careers_url: http://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/job/303472
+  ats_platform: custom
+  india_hiring: Bengaluru software engineering roles; snippet counts 35 India roles, 17 Bengaluru, 26 software engineering
+  backend_relevance: med
+  notes: IT full-stack/microservices plus storage/networking systems; single-job URL
+- company: Hewlett Packard Enterprise (HPE)
+  segment: fortune500
+  careers_url: https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Bengaluru-Karntaka-India/Software-Engineer_1211943-1
+  ats_platform: workday
+  india_hiring: Bengaluru, Karnataka, India software engineer roles, hybrid
+  backend_relevance: med
+  notes: Networking/cloud systems software; C/C++ heavy
+- company: HP Inc.
+  segment: fortune500
+  careers_url: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Software-Development-Engineer--Frontend_3170250-1
+  ats_platform: workday
+  india_hiring: Bengaluru roles incl. Sr Software Engineer (Java) and Software Developer (Java) in snippets
+  backend_relevance: med
+  notes: Java backend roles exist amid print/PC and IT hiring
+- company: Accenture
+  segment: fortune500
+  careers_url: https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5983658-S2079996_en
+  ats_platform: custom
+  india_hiring: Bengaluru office; Java Full Stack / Spring Boot roles, 5-10 years, multiple postings
+  backend_relevance: high
+  notes: 'FLAG: Ireland-headquartered, not strict US Fortune 500; services/consulting model'
+- company: SAP
+  segment: fortune500
+  careers_url: https://careers.sap.com/go/SAP-Jobs-in-India/851201/
+  ats_platform: custom
+  india_hiring: SAP Jobs in India page; many Bangalore roles incl. Java platform, Python/LLM senior developer
+  backend_relevance: high
+  notes: 'FLAG: German-headquartered, not strict US Fortune 500; SAP Labs Bengaluru, SuccessFactors'
+- company: ServiceNow
+  segment: fortune500
+  careers_url: https://careers.servicenow.com/jobs/jbr0006266/senior-staff-data-platform-software-engineer-data-platform/
+  ats_platform: custom
+  india_hiring: Hyderabad primary, Bengaluru also; Java distributed systems/Kafka data platform role
+  backend_relevance: high
+  notes: Platform backend in Java; India hub mainly Hyderabad
+- company: Intuit
+  segment: fortune500
+  careers_url: https://jobs.intuit.com/location/bengaluru-jobs/27595/1269750-1267701-1277333/4
+  ats_platform: custom
+  india_hiring: Bengaluru jobs page, 16-24 roles in snippets; Senior/Staff Software Engineer, Bangalore
+  backend_relevance: high
+  notes: Fintech platform backend, distributed systems, Java/Kotlin/Python; strong fit (former employer)
+- company: PayPal
+  segment: fortune500
+  careers_url: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139397-1
+  ats_platform: workday
+  india_hiring: PayPal India, Bangalore (Sarjapur) and Chennai; snippet counts 70 India roles, 54 Bengaluru
+  backend_relevance: high
+  notes: Java/Spring Boot backend, payments scale, Kafka; direct fit
+- company: Uber
+  segment: fortune500
+  careers_url: https://jobs.uber.com/en/jobs/?countries=India&page=1&pagesize=10&search=software%20engineer
+  ats_platform: custom
+  india_hiring: India software engineer search; Bengaluru and Hyderabad engineering roles, Staff/Sr levels
+  backend_relevance: high
+  notes: Distributed systems backend; Java/Python/Go; Bengaluru + Hyderabad hubs
+- company: eBay
+  segment: fortune500
+  careers_url: https://jobs.ebayinc.com/us/en/job/R0072644
+  ats_platform: custom
+  india_hiring: Software Engineer 3, Bengaluru; backend/platform and SRE roles citing Java/Go/Python
+  backend_relevance: high
+  notes: Commerce platform backend, Spring Boot/Kafka in related postings; single-job URL
+- company: AMD
+  segment: fortune500
+  careers_url: http://careers.amd.com/careers-home/jobs?categories=Engineering&country=India&page=4
+  ats_platform: custom
+  india_hiring: India engineering search; Bangalore Design Center and Hyderabad roles
+  backend_relevance: low
+  notes: Silicon/firmware/compiler heavy; occasional Java/Python enterprise roles
+- company: NetApp
+  segment: fortune500
+  careers_url: https://careers.netapp.com/job/bengaluru/software-engineer-cloud-distributed-java-python/27600/99523913744
+  ats_platform: custom
+  india_hiring: 'Bengaluru software engineering roles, incl. cloud/distributed Java/Python (Instaclustr: Cassandra/Kafka/PostgreSQL)'
+  backend_relevance: high
+  notes: Distributed data platform backend is strong fit; also Go/Kubernetes roles
+- company: Palo Alto Networks
+  segment: fortune500
+  careers_url: https://jobs.paloaltonetworks.com/en/employment/bengaluru-karnataka-india-product-engineering-jobs/47263/9376336/1269750-1267701-1277331-1277333/4
+  ats_platform: custom
+  india_hiring: Product Engineering jobs in Bengaluru (23); snippet counts ~140 India roles, 101 Bengaluru
+  backend_relevance: med
+  notes: Cloud security platform backend/full-stack; some networking/firmware
+- company: Visa
+  segment: fortune500
+  careers_url: https://jobs.smartrecruiters.com/Visa/743999916592736-staff-software-engineer-java-backend?trid=976806e1-739b-408f-99f9-34f5f9ab428e&rsid=d2aed864-4cde-4a8f-93c4-158edaeb7a19
+  ats_platform: smartrecruiters
+  india_hiring: Bangalore office; Staff Software Engineer Java Backend and Sr Consultant Java Backend roles
+  backend_relevance: high
+  notes: Payments backend Java/J2EE/Spring at scale; single-job URL evidencing SmartRecruiters
+- company: Mastercard
+  segment: fortune500
+  careers_url: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer_R-294363
+  ats_platform: workday
+  india_hiring: Mastercard Technology India, Pune primary (176 of 236 India roles in snippet), Delhi NCR, minimal Bengaluru
+  backend_relevance: high
+  notes: Java/Spring Boot microservices, event-driven; relocation to Pune likely
+- company: Micron Technology
+  segment: fortune500
+  careers_url: https://careers.micron.com/careers?filter_include_remote=1&location=india&pid=40061739&query=Software Development&sort_by=relevance&start=0
+  ats_platform: custom
+  india_hiring: Software Development jobs in India (155); Bengaluru Senior Developer Java Full Stack, Hyderabad roles
+  backend_relevance: med
+  notes: Mix of SSD/firmware and IT enterprise Java; filter to enterprise/platform teams
+- company: Western Digital
+  segment: fortune500
+  careers_url: https://jobs.smartrecruiters.com/WesternDigital/744000088117532-engineer-applications-engineering-
+  ats_platform: smartrecruiters
+  india_hiring: Bengaluru, India engineering roles; data platform roles citing Java/Kafka/Kubernetes in snippets
+  backend_relevance: med
+  notes: Manufacturing/data platform backend; smaller India software footprint
+- company: Texas Instruments
+  segment: fortune500
+  careers_url: https://careers.ti.com/en/sites/CX/job/25021057
+  ats_platform: custom
+  india_hiring: Bengaluru, KA, IN software engineer roles
+  backend_relevance: low
+  notes: Embedded/firmware C/C++ focus; poor Java/backend fit
+- company: Netflix
+  segment: fortune500
+  careers_url: https://explore.jobs.netflix.net/careers?location=India+-+Remote&pid=790304378358&domain=netflix.com&sort_by=relevance
+  ats_platform: custom
+  india_hiring: 9 open jobs India-Remote in snippet; visible India roles are Mumbai content/production, not engineering
+  backend_relevance: low
+  notes: No India backend engineering evidence in snippets; watchlist only
+- company: JPMorgan Chase
+  segment: fortune500
+  careers_url: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?keyword=Emerging%20Talent
+  ats_platform: oracle
+  india_hiring: 187-218 India roles Bengaluru/Hyderabad/Mumbai; Lead/Senior Java AWS Kafka Python
+  backend_relevance: high
+  notes: Oracle Cloud careers; normalize keyword param
+- company: Goldman Sachs
+  segment: fortune500
+  careers_url: https://higher.gs.com/roles/159964
+  ats_platform: custom
+  india_hiring: 137 India roles ~79% Bengaluru; Core engineering Java/Python VP roles
+  backend_relevance: high
+  notes: Single-role URL evidencing portal
+- company: Morgan Stanley
+  segment: fortune500
+  careers_url: https://morganstanley.eightfold.ai/careers?location=Bengaluru%2C%20Karnataka%2C%20India&pid=549772287665&domain=morganstanley.com&sort_by=relevance
+  ats_platform: custom
+  india_hiring: Bengaluru search 22 jobs; Java Lead VP, Backend Director; ATS Eightfold (outside enum, mapped custom)
+  backend_relevance: high
+  notes: Eightfold ATS
+- company: Wells Fargo
+  segment: fortune500
+  careers_url: https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/CIB-Lending-Operations-Administration-Associate-P1_R-585747
+  ats_platform: workday
+  india_hiring: 150 India roles Bengaluru/Hyderabad; Lead/Senior Java Kafka MongoDB payments
+  backend_relevance: high
+  notes: Single-job URL evidencing Workday tenant
+- company: Bank of America
+  segment: fortune500
+  careers_url: https://careers.bankofamerica.com/en-us/job-detail/26045561/software-engineer-multiple-locations
+  ats_platform: custom
+  india_hiring: BA Continuum India 5 locations incl Hyderabad/Mumbai/Chennai/GIFT; Java Spring Boot microservices
+  backend_relevance: high
+  notes: Single-job URL
+- company: Citi
+  segment: fortune500
+  careers_url: https://jobs.citi.com/job/pune/fullstack-java-developer-vice-president/287/104961199168
+  ats_platform: custom
+  india_hiring: 625-792 India roles Pune largest then Mumbai/Chennai/Gurugram/Bengaluru; Senior Java Spring Python AVP/VP
+  backend_relevance: high
+  notes: Single-job URL
+- company: American Express
+  segment: fortune500
+  careers_url: https://careers.americanexpress.com/en/sites/CX_1/jobs?intlink=us-amex-career-en-us-technology-explore-all-jobs&lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000228786
+  ats_platform: custom
+  india_hiring: Sr Software/AI/Director roles Bengaluru Gurugram Chennai
+  backend_relevance: high
+  notes: Technology-filtered search; Oracle CX style URL
+- company: Capital One
+  segment: fortune500
+  careers_url: https://www.capitalonecareers.com/job/bengaluru/senior-manager-ai-engineer/1732/102494439296
+  ats_platform: custom
+  india_hiring: Bengaluru Lead/Principal SWE Card Tech Java/Go/Node/Python distributed systems
+  backend_relevance: high
+  notes: Single-job URL
+- company: Target
+  segment: fortune500
+  careers_url: https://indiajobs.target.com/employment/bengaluru-karnataka-india-target-tech-jobs/1118/67611/1269750-1267701-1277331-1277333/4
+  ats_platform: custom
+  india_hiring: Bengaluru Target Tech dozens roles Lead Backend/Principal/Senior; Java/Kotlin Spring Boot Kubernetes
+  backend_relevance: high
+  notes: India tech search page
+- company: Pfizer
+  segment: fortune500
+  careers_url: https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/Manager---Data-Analytics-and-AI-Engineer_4968763
+  ats_platform: workday
+  india_hiring: Chennai Digital & Technology GCC data/AI/platform
+  backend_relevance: med
+  notes: Single-job URL
+- company: GE Aerospace
+  segment: fortune500
+  careers_url: https://careers.geaerospace.com/global/en/job/R5044954/sr-data-scientist
+  ats_platform: custom
+  india_hiring: Bengaluru JFWTC; 16 India roles mostly aerospace/data
+  backend_relevance: low
+  notes: Single-job URL
+- company: Honeywell
+  segment: fortune500
+  careers_url: https://careers.honeywell.com/en/sites/Honeywell/job/158440/
+  ats_platform: custom
+  india_hiring: 105 India roles Bengaluru/Pune/Hyderabad; Bengaluru Java Full Stack posting
+  backend_relevance: med
+  notes: Single-job URL; Oracle CX style
+- company: Boeing
+  segment: fortune500
+  careers_url: https://jobs.boeing.com/job/-/-/185/103782683488
+  ats_platform: custom
+  india_hiring: Boeing India Bengaluru 5500+ engineering; Lead Java Full Stack Spring Boot REST
+  backend_relevance: med
+  notes: Single-job URL
+- company: Ford
+  segment: fortune500
+  careers_url: https://www.careers.ford.com/en/job/chennai/controls-engineer/48560/105154683968
+  ats_platform: custom
+  india_hiring: Chennai Java/Spring Boot backend eCommerce, Python/GCP
+  backend_relevance: med
+  notes: Single-job URL
+- company: General Motors
+  segment: fortune500
+  careers_url: https://search-careers.gm.com/en/jobs/jr-202622104/dla-senior-engineer-full-stack-fastapi-plc/
+  ats_platform: custom
+  india_hiring: 5 India roles Bengaluru GMTCI; Python/FastAPI example
+  backend_relevance: low
+  notes: Single-job URL
+- company: Caterpillar
+  segment: fortune500
+  careers_url: https://careers.caterpillar.com/en/jobs/r0000408710/lead-software-engineer-platform-services/
+  ats_platform: custom
+  india_hiring: 264 India roles Bengaluru/Chennai ~47 SWE Technology/Digital/Data
+  backend_relevance: med
+  notes: Single-job URL; some C#/.NET
+- company: ExxonMobil
+  segment: fortune500
+  careers_url: https://jobs.exxonmobil.com/search/?createNewAlert=false&q=&locationsearch=india&optionsFacetsDD_department=&optionsFacetsDD_shifttype=&optionsFacetsDD_country=
+  ats_platform: custom
+  india_hiring: Bengaluru GBC Technology Python AI/data Senior Developer
+  backend_relevance: med
+  notes: India-filtered search; SuccessFactors style
+- company: Chevron
+  segment: fortune500
+  careers_url: https://chevron.wd5.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Instrumentation-and-Electrical-Facility-Engineer_R000072924
+  ats_platform: workday
+  india_hiring: Chevron ENGINE Bengaluru Integration SWE Azure APIs, Full Stack/Data
+  backend_relevance: med
+  notes: Single-job URL evidencing tenant
+- company: Procter & Gamble
+  segment: fortune500
+  careers_url: https://www.pgcareers.com/in/en/job/R000164276
+  ats_platform: custom
+  india_hiring: Hyderabad IT Hub Full Stack AI Workspace, Sr Data/AI; 34 India roles
+  backend_relevance: med
+  notes: Single-job URL
+- company: PepsiCo
+  segment: fortune500
+  careers_url: https://www.pepsicojobs.com/main/jobs?country=India&keywords=Software Engineer&locations=Hyderabad,Telangana,India&page=1
+  ats_platform: custom
+  india_hiring: Hyderabad Digital Products Software/Senior Engineer Python/cloud/DevOps; 167 Hyderabad results in snippet
+  backend_relevance: med
+  notes: URL contains spaces verbatim from search
+- company: Disney
+  segment: fortune500
+  careers_url: https://www.disneycareers.com/en/employment/bengaluru-technology-jobs/391/26715/1269750-1267701-1277333/4/4
+  ats_platform: custom
+  india_hiring: 64 Bengaluru technology jobs; Staff/Senior SWE Identity Java/Scala/Kotlin microservices, Ad Platforms distributed
+  backend_relevance: high
+  notes: Bengaluru tech search
+- company: Airbnb
+  segment: fortune500
+  careers_url: https://careers.airbnb.com/positions/7525479/?gh_jid=7525479
+  ats_platform: greenhouse
+  india_hiring: Sr Staff SWE Payments India-remote; Bengaluru hub, ~6 India roles Oct 2026
+  backend_relevance: med
+  notes: FLAG verify Fortune 500 eligibility; gh_jid evidences Greenhouse
+- company: Flipkart
+  segment: startup1000+
+  careers_url: https://www.flipkartcareers.com/jobslist
+  ats_platform: custom
+  india_hiring: 69 openings incl Bengaluru Tech Lead, Principal SWE
+  backend_relevance: high
+  notes: Employee count unverified snippets, plausibly >>1000; distributed backend
+- company: Razorpay
+  segment: startup1000+
+  careers_url: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited
+  ats_platform: greenhouse
+  india_hiring: 24 jobs Bengaluru-heavy Lead SDE; 3000+ employees snippet
+  backend_relevance: high
+  notes: Lead SDE 5+ Go/Java/Python
+- company: PhonePe
+  segment: startup1000+
+  careers_url: https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006778-software-engineer-data-platform-3-5-years-
+  ats_platform: smartrecruiters
+  india_hiring: Bengaluru backend 3-5/5-7/7-10y; 169 open roles 2026-12-26 aggregator
+  backend_relevance: high
+  notes: Java/C++ distributed MySQL/NoSQL; single-job URL
+- company: Swiggy
+  segment: startup1000+
+  careers_url: https://careers.swiggy.in/tech-careers
+  ats_platform: custom
+  india_hiring: Bengaluru SDE II/III backend; 122 India openings 30 Bengaluru snippet; 1000+ employees
+  backend_relevance: high
+  notes: Go/Java Kafka Redis AWS/k8s
+- company: Zomato
+  segment: startup1000+
+  careers_url: https://careers.smartrecruiters.com/Zomato1?oga=true
+  ats_platform: smartrecruiters
+  india_hiring: Gurugram SWE Back End; Gurugram/Bengaluru Eternal Limited
+  backend_relevance: high
+  notes: Java/Go/Python; count unverified plausibly >1000
+- company: Meesho
+  segment: startup1000+
+  careers_url: https://jobs.lever.co/meesho
+  ats_platform: lever
+  india_hiring: 59-63 India openings late Dec 2026 mostly Bengaluru
+  backend_relevance: high
+  notes: SDE IV Backend Java/Python Senior Backend Bengaluru
+- company: Paytm
+  segment: startup1000+
+  careers_url: https://jobs.lever.co/paytm?location=Bengaluru%2C+Karnataka
+  ats_platform: lever
+  india_hiring: Backend Bengaluru/Noida; 149 India openings 21 Bengaluru; 1000+ employees
+  backend_relevance: high
+  notes: Java Spring Boot Kafka Redis microservices
+- company: Freshworks
+  segment: startup1000+
+  careers_url: https://careers.smartrecruiters.com/Freshworks?locationType=REMOTE,HYBRID,ONSITE
+  ats_platform: smartrecruiters
+  india_hiring: Bengaluru Chennai Hyderabad jobs; 5001-10000 employees snippet
+  backend_relevance: high
+  notes: Lead/Staff Backend Hyderabad/Bengaluru Java/Python
+- company: Lenskart
+  segment: startup1000+
+  careers_url: https://lenskartcareers.recruitee.com/o/backend-engineer
+  ats_platform: custom
+  india_hiring: Backend Engineer Bangalore; ~90 open roles aggregators
+  backend_relevance: high
+  notes: 4+ Java backend; Recruitee domain mapped custom; single-job URL
+- company: Policybazaar
+  segment: startup1000+
+  careers_url: https://www.policybazaar.com/careers/
+  ats_platform: custom
+  india_hiring: Technology careers Gurugram hiring
+  backend_relevance: med
+  notes: Spring Boot Java/Kafka/k8s/Postgres Python/FastAPI; size evidence weak 14000+ aggregator
+- company: Groww
+  segment: startup1000+
+  careers_url: https://job-boards.eu.greenhouse.io/growwreferrals
+  ats_platform: greenhouse
+  india_hiring: Backend SDE II Bengaluru-VTP; SDE II/III backend; 2168 employees Dec 2026 snippet
+  backend_relevance: high
+  notes: Java/Spring microservices; board referrals-only per snippet
+- company: Nykaa
+  segment: startup1000+
+  careers_url: https://careers.nykaa.com/b3a24b9e-ae8f-448b-a1fe-171487b08bb1
+  ats_platform: custom
+  india_hiring: Bengaluru/Mumbai/Gurugram hiring; 5001-10000 employees snippets
+  backend_relevance: med
+  notes: Staff Java/system design earlier; backend intermittent; single-job URL verify live
+- company: BrowserStack
+  segment: startup1000+
+  careers_url: https://browserstack.wd3.myworkdayjobs.com/External
+  ats_platform: workday
+  india_hiring: India Remote Mumbai roles 17-27 jobs; 1200+ employees official
+  backend_relevance: high
+  notes: Scalable backend Java/Python/Ruby/Node/Go
+- company: Zoho
+  segment: startup1000+
+  careers_url: https://www.zoho.com/careers/jobdetails?job_id=193779000024445975
+  ats_platform: custom
+  india_hiring: India engineering Chennai/Tenkasi/Bengaluru; 19K+ employees snippet
+  backend_relevance: med
+  notes: Java/Python; single-job URL
+- company: Urban Company
+  segment: startup1000+
+  careers_url: https://careers.urbancompany.com/jobs
+  ats_platform: custom
+  india_hiring: Engineering Bengaluru/Gurugram etc 11 openings; 1001-5000 employees
+  backend_relevance: med
+  notes: SDE II Backend Gurugram Node/TS Mongo/MySQL/Redis
+- company: Myntra
+  segment: startup1000+
+  careers_url: https://life.myntra.com/
+  ats_platform: custom
+  india_hiring: Backend Bengaluru snippets; official Life search-jobs site
+  backend_relevance: high
+  notes: Senior Backend Java/Golang Spring Redis/Mongo/ES; Architect Backend distributed
+- company: Chargebee
+  segment: startup1000+
+  careers_url: https://jobs.chargebee.com/job/Chennai-India-Integration-Specialist/43460644/?utm_source=Sapphire+Ventures+job+board&utm_medium=getro.com&gh_src=Sapphire+Ventures+job+board
+  ats_platform: custom
+  india_hiring: Lead Backend Chennai hybrid Senior Bengaluru; size conflicting 1000+ vs 500+
+  backend_relevance: high
+  notes: Java/Spring 7+ Python/FastAPI; single-job URL filled
+- company: Unacademy
+  segment: startup1000+
+  careers_url: https://careers.smartrecruiters.com/Unacademy
+  ats_platform: smartrecruiters
+  india_hiring: 3 Bengaluru jobs incl SWE Backend
+  backend_relevance: med
+  notes: CAUTION stale postings, size conflict, layoffs; verify headcount/live roles
+- company: Slice
+  segment: startup1000+
+  careers_url: https://careers.kula.ai/slice/50594-sde-2-backend
+  ats_platform: custom
+  india_hiring: SDE2 Backend Bengaluru Staff Backend; 1001-5000 employees
+  backend_relevance: high
+  notes: Kotlin/Java/Kafka/AWS/Postgres/Python; Kula domain mapped custom
+- company: KreditBee
+  segment: startup1000+
+  careers_url: https://www.kreditbee.in/careers/nurture
+  ats_platform: custom
+  india_hiring: Bengaluru software/backend; 1001-5000 employees
+  backend_relevance: high
+  notes: Senior Python Backend 4-6, Go/Python, distributed; URL graduate page verify board
+- company: Zepto
+  segment: startup1000+
+  careers_url: https://www.zepto.com/s/careers
+  ats_platform: custom
+  india_hiring: 39-48 open roles Bengaluru-heavy Lead Backend Dec 2026; 5K-10K employees band
+  backend_relevance: high
+  notes: Backend Golang, Go/Python/Java Kafka Postgres Redis k8s/AWS
+- company: Cars24
+  segment: startup1000+
+  careers_url: https://careers.cars24.com/
+  ats_platform: custom
+  india_hiring: 31 roles; backend Gurugram/Bengaluru; 1001-5000 employees
+  backend_relevance: high
+  notes: SDE II Backend Java/Go/Python microservices Redis Kafka
+- company: Pine Labs
+  segment: startup1000+
+  careers_url: https://www.pinelabs.com/careers/open-jobs
+  ats_platform: custom
+  india_hiring: Bengaluru/Noida roles Java backend Noida; ~5000 employees official
+  backend_relevance: high
+  notes: Java Backend Spring Boot distributed multi-tenant
+- company: MakeMyTrip
+  segment: startup1000+
+  careers_url: https://careers.makemytrip.com/
+  ats_platform: custom
+  india_hiring: Bangalore/Gurgaon offices; 1000+ employees snippet
+  backend_relevance: high
+  notes: Senior SWE II Backend Bangalore Java 4-6 Lead 6-8
+- company: Delhivery
+  segment: startup1000+
+  careers_url: https://www.delhivery.com/careers.html
+  ats_platform: custom
+  india_hiring: Backend/engineering Gurugram; team 75000+ official incl contractual
+  backend_relevance: med
+  notes: Scalable backend logistics Python/Java
+- company: Atlassian
+  segment: startup1000+
+  careers_url: https://www.atlassian.com/company/careers/details/25577
+  ats_platform: custom
+  india_hiring: Bengaluru office remote India; Senior/Principal Backend
+  backend_relevance: high
+  notes: Public; iCIMS evidenced alternate URL, mapped custom; Java/Python/Kotlin/Go/Scala
+- company: Databricks
+  segment: startup1000+
+  careers_url: https://www.databricks.com/company/careers/engineering---pipeline/senior-staff-software-engineer-backend-7651345002
+  ats_platform: custom
+  india_hiring: Senior Staff Backend Bangalore; expanding Bengaluru AI eng
+  backend_relevance: high
+  notes: Private scaleup; single-job URL
+- company: Snowflake
+  segment: startup1000+
+  careers_url: https://careers.snowflake.com/us/en/search-results?keywords=Indi
+  ats_platform: custom
+  india_hiring: Bengaluru/Pune roles Senior SWE Cortex Tools Bengaluru
+  backend_relevance: med
+  notes: Public; query truncated as returned
+- company: Stripe
+  segment: startup1000+
+  careers_url: https://stripe.com/careers/listing/staff-engineer-core-infrastructure/8070949
+  ats_platform: custom
+  india_hiring: Staff Core Infra Bangalore; India Payments Backend Bengaluru; 5000+ employees snippet
+  backend_relevance: high
+  notes: Ruby/Java/Go distributed payments; single-job URL
+- company: LinkedIn
+  segment: startup1000+
+  careers_url: https://jobs.smartrecruiters.com/LinkedIn3/744000167366988
+  ats_platform: smartrecruiters
+  india_hiring: Software Engineer Bangalore systems/backend
+  backend_relevance: high
+  notes: Microsoft subsidiary; Java/Python/Go/Scala Kafka
+- company: GitLab
+  segment: startup1000+
+  careers_url: http://job-boards.greenhouse.io/gitlab
+  ats_platform: greenhouse
+  india_hiring: Board lists Bangalore India roles Delivery Release, Staff Security Bangalore
+  backend_relevance: high
+  notes: Public all-remote; check country eligibility per role; Ruby/Go
+- company: MongoDB
+  segment: startup1000+
+  careers_url: https://www.mongodb.com/careers/jobs/8121701
+  ats_platform: greenhouse
+  india_hiring: Bengaluru/Gurugram hybrid Staff Engineer Bengaluru
+  backend_relevance: high
+  notes: Public; Greenhouse evidenced snippet; distributed Python/Go/Java. NOTE already applied Dec 2026 - exclude until cooldown
+- company: Cloudflare
+  segment: startup1000+
+  careers_url: https://www.cloudflare.com/careers/jobs/?search=Platform
+  ats_platform: custom
+  india_hiring: Software Engineer Platforms Bengaluru backend/platform
+  backend_relevance: high
+  notes: Public; Go/TS/Python/Rust/Java k8s
+- company: Twilio
+  segment: startup1000+
+  careers_url: https://jobs.twilio.com/careers/job/1099556746364?domain=twilio.com&hl=en
+  ats_platform: custom
+  india_hiring: Segment Data Platform India states incl Karnataka; Bengaluru backend
+  backend_relevance: high
+  notes: Public; Java/Go/AWS billions events
+- company: Okta
+  segment: startup1000+
+  careers_url: https://www.okta.com/company/careers/rd/staff-software-engineer-8161278/?gh_src=uyecx0rm1us
+  ats_platform: custom
+  india_hiring: Many Bengaluru R&D Staff/Principal Backend, Backend Architect
+  backend_relevance: high
+  notes: Public; gh_src suggests Greenhouse not asserted; Java/Spring/MySQL/AWS
+- company: Rippling
+  segment: startup1000+
+  careers_url: https://www.rippling.com/careers/open-roles?location=Bangalore, India&search=Soft
+  ats_platform: custom
+  india_hiring: 32-44 Bangalore roles many engineering
+  backend_relevance: high
+  notes: Private scaleup; Python/Go/Django/Mongo/AWS; spaces in URL verbatim
+- company: Deel
+  segment: startup1000+
+  careers_url: https://jobs.deel.com/deel/job-details/ba26a095-c519-40f9-8004-f563d16b6a0a/application
+  ats_platform: custom
+  india_hiring: Senior Full Stack India Remote; Backend/Infra India in lists; 7000 team snippet
+  backend_relevance: med
+  notes: Remote-first; linked job GMT-3..-5 verify India eligibility
+- company: Ramp
+  segment: startup1000+
+  careers_url: https://jobs.ashbyhq.com/ramp/3cfbf693-58e3-423f-87a8-a93dbd0839b0?placement=jobs_list&position=60
+  ats_platform: ashby
+  india_hiring: Aggregator copies Senior Backend Vendor Mgmt (India), Backend AI Ventures (India) Dec 2026
+  backend_relevance: med
+  notes: Verify India eligibility per role; Python/Flask/Postgres/Temporal
+- company: Figma
+  segment: startup1000+
+  careers_url: https://www.figma.com/careers
+  ats_platform: custom
+  india_hiring: Careers lists Bengaluru location; Distributed Systems/Data Infra teams
+  backend_relevance: med
+  notes: Weak India backend evidence; remote US/Canada stated
+- company: Notion
+  segment: startup1000+
+  careers_url: https://jobs.ashbyhq.com/notion
+  ats_platform: ashby
+  india_hiring: Forward Deployed Engineer India Hyderabad hybrid; Hyderabad Infra/Data roles
+  backend_relevance: med
+  notes: Private scaleup; India eng small founding-stage
+- company: Wise
+  segment: startup1000+
+  careers_url: https://wise.jobs/job/senior-backend-engineer-in-hyderabad-jid-3870
+  ats_platform: custom
+  india_hiring: Senior Backend Hyderabad expanding eng
+  backend_relevance: high
+  notes: Public; Java/Spring/Kotlin/Go Kafka microservices
+- company: Grab
+  segment: startup1000+
+  careers_url: https://www.grab.careers/en/jobs/744000163090489/lead-software-engineer-backend-anti-abuse/
+  ats_platform: smartrecruiters
+  india_hiring: Lead Backend Anti-Abuse Bangalore; payments/lending backend Bangalore
+  backend_relevance: high
+  notes: Public; Go; SmartRecruiters alternate URL evidenced
+- company: HubSpot
+  segment: startup1000+
+  careers_url: https://www.hubspot.com/careers/product-ux-engineering/jobs?page=1
+  ats_platform: custom
+  india_hiring: Filter includes Bengaluru India; hub Embassy Golf Links; India backend Java/MySQL/Kafka/AWS
+  backend_relevance: high
+  notes: Public; gh_jid alternate suggests Greenhouse
+- company: Zendesk
+  segment: startup1000+
+  careers_url: https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/?jobFamilyGroup=7ed80e27b9951001b0c724f848aa0000&jobFamilyGroup=5c7e2781e58b013cfae0600047618a63
+  ats_platform: workday
+  india_hiring: Pune roles R&D centre hybrid 3d/wk; Backend AI Copilot Senior/Staff
+  backend_relevance: high
+  notes: PE-owned; Java/Ruby/Python/Go
+- company: Thoughtworks
+  segment: startup1000+
+  careers_url: https://www.thoughtworks.com/en-in/careers/jobs/fe33eab0-df98-4b0c-a195-be746a522623
+  ats_platform: custom
+  india_hiring: Bangalore Koramangala on-site; 10000+ in 17 countries snippet
+  backend_relevance: med
+  notes: Consultancy not product; Java/Spring/Go Kafka/Flink/Spark
+- company: EPAM
+  segment: startup1000+
+  careers_url: https://jobs.welcome.epam.in/vacancy/lead-security-system-engineer-vulnerability-management-with-python-blts7iqeqoxbjkwb0dz
+  ats_platform: custom
+  india_hiring: EPAM India 13200+ 7 locations snippet; Senior Java Hyderabad Python backend BLR/HYD/Pune
+  backend_relevance: med
+  notes: IT services consultancy; Java/Spring/Kafka
+- company: Rubrik
+  segment: startup1000+
+  careers_url: https://job-boards.greenhouse.io/embed/job_board?for=rubrik
+  ats_platform: greenhouse
+  india_hiring: Principal Bangalore, Senior Systems/CPD Bengaluru, DB Reliability Bengaluru
+  backend_relevance: high
+  notes: Public; Bangalore innovation hub
+- company: Cohesity
+  segment: startup1000+
+  careers_url: https://www.cohesity.com/careers/open-positions/?gh_jid=84616491bb8410009e68da8881d50000&type=wd
+  ats_platform: custom
+  india_hiring: Staff SWE Bangalore; Bangalore/Pune backend
+  backend_relevance: med
+  notes: Private scaleup; gh_jid suggests Greenhouse; C++ distributed
+- company: CrowdStrike
+  segment: startup1000+
+  careers_url: https://crowdstrike.wd5.myworkdayjobs.com/en-GB/crowdstrikecareers/job/India---Pune/Sr-Engineer---Cloud_R30127
+  ats_platform: workday
+  india_hiring: India Pune Backend Engineer II hybrid; Sr Backend SOAR
+  backend_relevance: high
+  notes: Public; Go/Kafka/Cassandra/ES/Redis/k8s

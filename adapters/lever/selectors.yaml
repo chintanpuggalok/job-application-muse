@@ -1,0 +1,8 @@
+# Lever ATS (jobs.lever.co/<company>/<id>/apply) - UNVERIFIED, map on first run.
+name: "input[name=name]"
+email: "input[name=email]"
+phone: "input[name=phone]"
+resume_upload: "input[type=file][name=resume], input[type=file]"
+linkedin: "input[name*=linkedin]"
+submit_button: "button[type=submit], #btn-submit"
+confirmation: "body"

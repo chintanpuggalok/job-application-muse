@@ -1,0 +1,9 @@
+# Indeed apply flow - UNVERIFIED, map on first run.
+apply_button: "button:has-text('Apply now'), #indeedApplyButton"
+name: "input[name*=name]"
+email: "input[type=email]"
+phone: "input[type=tel]"
+resume_upload: "input[type=file]"
+continue_button: "button:has-text('Continue')"
+submit_button: "button:has-text('Submit')"
+confirmation: "body"
