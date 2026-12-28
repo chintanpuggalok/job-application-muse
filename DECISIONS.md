@@ -133,3 +133,6 @@ with status and next action.
 what happened?" Without evidence, "applied" is an agent claim; with a
 confirmation capture, it is a record. It also prevents duplicate
 applications — already-applied companies are excluded by criteria.
+
+## 12. Intake UX: options, split questions, recommended default, remembered answers
+Preferences/data intake splits compound questions into single questions wherever possible, offers tap options instead of free text wherever answers are bounded (notice period, work mode, relocation, sponsorship, start date...), and pre-marks a RECOMMENDED option derived from the user's known profile with a short why. Every answer is remembered in the answers bank (with timestamp/source), reused automatically in autofill previews and future forms, editable/forgettable per answer, and never re-asked once answered.
