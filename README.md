@@ -44,13 +44,27 @@ Two surfaces sit on top of this engine:
    into `profile.yaml` (the answers bank) and `criteria.yaml` (hard filters).
    Unknown fields are marked `needs_user`; the engine refuses to submit while
    required ones are unset. It never invents an answer.
-2. **Find roles** on the portal registry (`portals.yaml`: Fortune 500
-   companies and startups/scaleups with 1,000+ employees that hire in India,
-   each with careers URL and ATS platform) and aggregators (LinkedIn, Indeed,
-   Naukri, Wellfound).
-3. **Approval queue** — candidate jobs that pass hard filters wait for your
-   approve/skip, with a fit reason. This gate is enforced in code
-   (`engine/core.py`), not by convention.
+2. **Find roles** — hourly sweep, LinkedIn excluded. Primary discovery is
+   search-engine `site:` queries against ATS boards
+   (`site:job-boards.greenhouse.io`, `site:jobs.ashbyhq.com`,
+   `site:jobs.lever.co`, `site:myworkdayjobs.com`,
+   `site:jobs.smartrecruiters.com`) with title ORs, location
+   (remote/hybrid, India/APAC/Singapore/EU/US), stack terms, `-intern`,
+   and `after:<recent date>` for fresh postings — apply early, on the
+   canonical ATS form. Plus the portal registry (`portals.yaml` +
+   `portals-singapore.yaml`: 137 companies) and aggregators (Indeed,
+   Naukri, Wellfound, MyCareersFuture). Salaries show original currency
+   plus an approximate INR equivalent (₹ lakh/yr, rate labelled);
+   unlisted salary is assumed to fit and never penalised.
+3. **Knockout pre-check + approval** — before applying, work
+   authorisation, location, mandatory experience and screening answers
+   are checked against the answers bank so auto-rejecting roles are
+   skipped, not burned. Accurate terminology only — no keyword stuffing
+   or hidden text; clean, parseable resume; outcomes tracked and fit
+   scoring adjusted from responses. Fit ≥ 75 auto-applies with
+   inform-after; below 75 waits in a swipe deck (right = apply,
+   left = skip, undo grace window). Resume upload to application sites
+   is whitelisted; other documents still need approval.
 4. **Autofill preview + dry-run** — the form is filled from the answers bank
    and screenshotted; you can see exactly what will be submitted.
 5. **Submit** — live mode only, approved jobs only, rate-limited and

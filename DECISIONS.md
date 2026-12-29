@@ -148,3 +148,47 @@ If a portal needs an account, create it (user pre-authorised 2026-12-29). Use th
 
 ## 16. Auto-apply recommended jobs (fit >= 75)
 User authorised 2026-12-29: keep applying to recommended jobs with fit score >= 75 without per-job approval; inform after each submission with confirmation evidence. Below 75 still needs approval. Daily caps, excluded companies, unknown-question pause, OTP/login ping, and Singapore/EU/US/India criteria still apply. Dry-run off for this lane.
+
+## 17. Discovery via ATS site: queries, hourly sweep, no LinkedIn
+Roles are discovered primarily by searching ATS boards directly with
+search-engine `site:` queries — e.g. `site:job-boards.greenhouse.io`,
+`site:jobs.ashbyhq.com`, `site:jobs.lever.co`,
+`site:myworkdayjobs.com`, `site:jobs.smartrecruiters.com` — combined with
+title ORs ("Senior Backend Engineer" OR "Staff Backend Engineer"),
+location terms (remote/hybrid, India/APAC/Singapore/EU/US), stack terms
+(Java/Python/Kotlin), exclusions (`-intern`), and a recency filter
+(`after:<recent date>`) so fresh postings surface and applications go in
+early, while the role is still being actively reviewed. This finds the
+canonical ATS posting instead of aggregator copies, and each hit already
+maps to a known form engine. The sweep runs hourly, rotating sources so
+no portal is hammered. LinkedIn is excluded from sweeping entirely:
+automated browsing there returned a rate-limit (HTTP 429), and the
+account risk outweighs the marginal listings.
+
+## 18. Knockout pre-check before applying
+Before any submission, the posting's knockout criteria are checked against
+the answers bank: work authorisation/sponsorship, required location or
+relocation, mandatory experience level, and screening questions with
+disqualifying answers. A role that would auto-reject on a knockout is
+skipped or surfaced for a human decision instead of burning an
+application. Resume and answers use accurate, standard terminology for
+the role — no keyword stuffing, no hidden text — and the resume stays
+clean and machine-parseable. Outcomes are tracked per application
+(responded / rejected / silent) and the criteria/fit scoring adjusted
+from what actually gets responses.
+
+## 19. Salary display: INR equivalents; unlisted salary assumed to fit
+Every candidate shows the original salary plus an approximate INR
+equivalent (₹ lakh/year at a labelled rate) so EU/US/Singapore bands are
+comparable at a glance. If a posting lists no salary, it is assumed to
+fit the salary criteria: fit is not penalised and the role is not held
+back for missing pay data. Only a listed salary clearly below target
+counts against fit. No figure is ever invented for an unlisted salary.
+
+## 20. Swipe deck for below-threshold jobs; resume-upload whitelist
+Jobs below the auto-apply fit threshold (75) wait in a card deck: swipe
+right to approve/apply, swipe left to skip, with buttons/keys and an
+undo grace window before dispatch. Uploading the user's resume to job
+application sites is pre-approved (whitelisted) so apply runs don't ask
+per site; other personal documents still need approval, and a browser's
+own first-time file-access prompt can only be approved by the user.
